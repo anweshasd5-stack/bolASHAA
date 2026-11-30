@@ -1,0 +1,388 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated ASHA worker or supervisor profile with language and area assignment.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "email": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "role": {
+          "type": "string",
+          "enum": ["asha", "supervisor"]
+        },
+        "preferredLanguage": {
+          "type": "string",
+          "enum": ["en", "hi", "mr", "or"]
+        },
+        "assignedArea": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "displayName", "email", "role", "preferredLanguage", "assignedArea", "createdAt", "updatedAt"]
+    },
+    "Patient": {
+      "title": "Patient",
+      "description": "Household patient record managed by an ASHA worker for longitudinal continuity.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "workerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "workerName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "fullName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "age": {
+          "type": "number"
+        },
+        "village": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "category": {
+          "type": "string",
+          "enum": ["pregnant", "postnatal", "infant", "general"]
+        },
+        "pregnancyStage": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "lastBpSystolic": {
+          "type": "number"
+        },
+        "lastBpDiastolic": {
+          "type": "number"
+        },
+        "lastVisitSummary": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "lastVisitDate": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "consentObtained": {
+          "type": "boolean"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["id", "workerId", "workerName", "fullName", "age", "village", "category", "pregnancyStage", "lastBpSystolic", "lastBpDiastolic", "lastVisitSummary", "lastVisitDate", "consentObtained", "createdAt", "updatedAt"]
+    },
+    "VisitRecord": {
+      "title": "VisitRecord",
+      "description": "Explicitly confirmed voice-captured household visit record with extracted clinical fields and risk flags.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "patientId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "patientName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "workerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "workerName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "village": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "language": {
+          "type": "string",
+          "enum": ["en", "hi", "mr", "or"]
+        },
+        "visitType": {
+          "type": "string",
+          "enum": ["ANC", "PNC", "Immunization", "Newborn", "General"]
+        },
+        "transcript": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "structuredSummary": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000
+        },
+        "pregnancyStage": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "bpSystolic": {
+          "type": "number"
+        },
+        "bpDiastolic": {
+          "type": "number"
+        },
+        "symptoms": {
+          "type": "array"
+        },
+        "medicines": {
+          "type": "array"
+        },
+        "followUpRequired": {
+          "type": "boolean"
+        },
+        "followUpDate": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "followUpReason": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "riskLevel": {
+          "type": "string",
+          "enum": ["normal", "attention", "urgent"]
+        },
+        "riskFlags": {
+          "type": "array"
+        },
+        "reviewStatus": {
+          "type": "string",
+          "enum": ["none", "pending_review", "reviewed", "escalated"]
+        },
+        "reviewedBy": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "reviewNotes": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "consentConfirmed": {
+          "type": "boolean"
+        },
+        "workerConfirmed": {
+          "type": "boolean"
+        },
+        "capturedOffline": {
+          "type": "boolean"
+        },
+        "visitDate": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["id", "patientId", "patientName", "workerId", "workerName", "village", "language", "visitType", "transcript", "structuredSummary", "pregnancyStage", "bpSystolic", "bpDiastolic", "symptoms", "medicines", "followUpRequired", "followUpDate", "followUpReason", "riskLevel", "riskFlags", "reviewStatus", "reviewedBy", "reviewNotes", "consentConfirmed", "workerConfirmed", "capturedOffline", "visitDate", "createdAt", "updatedAt"]
+    },
+    "FollowUp": {
+      "title": "FollowUp",
+      "description": "Scheduled follow-up reminder generated from a patient visit.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "patientId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "patientName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "visitId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "workerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "village": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        },
+        "dueDate": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 40
+        },
+        "priority": {
+          "type": "string",
+          "enum": ["routine", "priority", "urgent"]
+        },
+        "status": {
+          "type": "string",
+          "enum": ["pending", "completed", "missed"]
+        },
+        "completedAt": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["id", "patientId", "patientName", "visitId", "workerId", "village", "reason", "dueDate", "priority", "status", "completedAt", "createdAt", "updatedAt"]
+    },
+    "AlertRule": {
+      "title": "AlertRule",
+      "description": "Supervisor-configured warning-sign rule for human clinical review.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "code": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 140
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 400
+        },
+        "severity": {
+          "type": "string",
+          "enum": ["attention", "urgent"]
+        },
+        "enabled": {
+          "type": "boolean"
+        },
+        "bpSystolicThreshold": {
+          "type": "number"
+        },
+        "bpDiastolicThreshold": {
+          "type": "number"
+        },
+        "updatedBy": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["id", "code", "title", "description", "severity", "enabled", "bpSystolicThreshold", "bpDiastolicThreshold", "updatedBy", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "User profile and language preference for ASHA workers and supervisors."
+    },
+    "/patients/{patientId}": {
+      "schema": { "$ref": "#/entities/Patient" },
+      "description": "Longitudinal patient profile and latest vitals for memory comparisons."
+    },
+    "/visits/{visitId}": {
+      "schema": { "$ref": "#/entities/VisitRecord" },
+      "description": "Confirmed household visit records with transcripts, structured data, and supervisor review status."
+    },
+    "/followups/{followUpId}": {
+      "schema": { "$ref": "#/entities/FollowUp" },
+      "description": "Scheduled follow-up visits and completion status."
+    },
+    "/alertRules/{ruleId}": {
+      "schema": { "$ref": "#/entities/AlertRule" },
+      "description": "Configurable warning-sign alert rules managed by supervisors."
+    }
+  }
+}

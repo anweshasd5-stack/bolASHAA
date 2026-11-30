@@ -1,0 +1,11 @@
+services:
+  bolasha:
+    build: .
+    ports:
+      - "8080:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      # Optional: Add GEMINI_API_KEY in your local environment to enable cloud speech transcription.
+      # Without GEMINI_API_KEY, BolASHA runs seamlessly using its deterministic multilingual parser.
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}

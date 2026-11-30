@@ -1,0 +1,494 @@
+                                               0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 64.7s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 64.8s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 65.0s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 65.1s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 65.3s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 65.4s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 65.6s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 65.7s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 65.9s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 66.0s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 66.2s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 66.3s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 66.5s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 66.6s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 66.8s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 66.9s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 67.1s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 67.2s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 67.4s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 67.5s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 67.7s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 67.8s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 68.0s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 68.1s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 68.3s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 68.4s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 68.6s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 68.7s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 68.9s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 69.0s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 69.2s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 69.3s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 69.5s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 69.6s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 69.8s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 69.9s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 70.1s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 70.2s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 70.4s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 70.5s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 70.7s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 70.8s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 71.0s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 71.1s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 71.3s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 71.4s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 71.6s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 71.7s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 71.9s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 72.0s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 72.2s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 72.3s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 72.5s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 72.6s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 72.8s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 72.9s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 73.1s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 73.2s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 73.4s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 73.5s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 73.7s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 73.8s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 74.0s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 74.1s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 74.3s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 74.4s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 74.6s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 74.7s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 74.9s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 75.0s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 75.2s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 75.3s (7/10)                                                                    docker:colima-ugsot256:1314fb
+ => [bolasha internal] load build definition from Dockerfile                                                0.0s          
+ => => transferring dockerfile: 283B                                                                        0.0s          
+ => [bolasha internal] load metadata for docker.io/library/node:22-alpine                                   1.0s          
+ => [bolasha internal] load .dockerignore                                                                   0.0s* package-
+ => => transferring context: 2B                                                                             0.0s          
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpine@sha25[+] Building 75.7s (8/10)                docker:colima-ugsot
+ => [bolasha internal] load build definition from Dock  0.0sb
+ => => transferring dockerfile: 283B                    0.0s
+ => [bolasha internal] load metadata for docker.io/lib  1.0s 
+ => [bolasha internal] load .dockerignore               0.0s
+ => => transferring context: 2B                         0.0s 
+ => [bolasha 1/6] FROM docker.io/library/node:22-alpin  0.0s
+ => => resolve docker.io/library/node:22-alpine@sha256  0.0s 
+ => [bolasha internal] load build context               0.0s
+ => => transferring context: 17.94kB                    0.0s-
+ => CACHED [bolasha 2/6] WORKDIR /app                   0.0s
+ => CACHED [bolasha 3/6] COPY package.json bun.lock* p  0.0s 
+ => ERROR [bolasha 4/6] RUN npm install                74.6s
+------
+ > [bolasha 4/6] RUN npm install:
+74.36 npm error code ERESOLVE
+74.36 npm error ERESOLVE could not resolve
+74.36 npm error
+74.36 npm error While resolving: vite@8.4.0
+74.36 npm error Found: esbuild@0.25.12
+74.36 npm error node_modules/esbuild
+74.36 npm error   dev esbuild@"^0.25.0" from the root project
+74.36 npm error
+74.36 npm error Could not resolve dependency:
+74.36 npm error peerOptional esbuild@"^0.27.0 || ^0.28.0" from vite@8.4.0
+74.36 npm error node_modules/vite
+74.36 npm error   vite@"^8.3.0" from the root project
+74.36 npm error   peer vite@"^5.2.0 || ^6 || ^7 || ^8" from @tailwindcss/vite@4.3.5
+74.36 npm error   node_modules/@tailwindcss/vite
+74.36 npm error     @tailwindcss/vite@"^4.3.3" from the root project
+74.36 npm error   1 more (@vitejs/plugin-react)
+74.36 npm error
+74.36 npm error Conflicting peer dependency: esbuild@0.28.2
+74.36 npm error node_modules/esbuild
+74.36 npm error   peerOptional esbuild@"^0.27.0 || ^0.28.0" from vite@8.4.0
+74.36 npm error   node_modules/vite
+74.36 npm error     vite@"^8.3.0" from the root project
+74.36 npm error     peer vite@"^5.2.0 || ^6 || ^7 || ^8" from @tailwindcss/vite@4.3.5
+74.36 npm error     node_modules/@tailwindcss/vite
+74.36 npm error       @tailwindcss/vite@"^4.3.3" from the root project
+74.36 npm error     1 more (@vitejs/plugin-react)
+74.36 npm error
+74.36 npm error Fix the upstream dependency conflict, or retry
+74.36 npm error this command with --force or --legacy-peer-deps
+74.36 npm error to accept an incorrect (and potentially broken) dependency resolution.
+74.36 npm error
+74.36 npm error
+74.36 npm error For a full report see:
+74.36 npm error /root/.npm/_logs/2026-11-30T17_56_12_060Z-eresolve-report.txt
+74.37 npm notice
+74.37 npm notice New major version of npm available! 10.9.9 -> 12.2.3
+74.37 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+74.37 npm notice To update run: npm install -g npm@12.2.3
+74.37 npm notice
+74.37 npm error A complete log of this run can be found in: /root/.npm/_logs/2026-11-30T17_56_12_060Z-debug-0.log
+------
+failed to solve: process "/bin/sh -c npm install" did not complete successfully: exit code: 1
+
+What's next:
+    Debug this Compose error with Gordon → docker ai "help me fix this compose error"
+anweshadebta@Anwesha-D bolasha 2 % 

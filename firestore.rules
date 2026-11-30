@@ -1,0 +1,339 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global Safety Net: Default-deny catch-all
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // --- Primitive Helpers ---
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedEmail() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isBootstrappedAdmin() {
+      return isVerifiedEmail() && request.auth.token.email == 'anwesha.debta040507@gmail.com';
+    }
+
+    function isSupervisor() {
+      return isBootstrappedAdmin() || (
+        isVerifiedEmail() &&
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function isOwner(userId) {
+      return isVerifiedEmail() && request.auth.uid == userId;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidLanguage(lang) {
+      return lang in ['en', 'hi', 'mr', 'or'];
+    }
+
+    function isValidStringArray(arr, maxItems, maxItemLen) {
+      return arr is list &&
+        arr.size() <= maxItems &&
+        (arr.size() == 0 || (arr[0] is string && arr[0].size() >= 1 && arr[0].size() <= maxItemLen));
+    }
+
+    // --- Entity Validation Blueprints ---
+    function isValidUser(data) {
+      return data.keys().hasAll(['uid', 'displayName', 'email', 'role', 'preferredLanguage', 'assignedArea', 'createdAt', 'updatedAt']) &&
+        data.keys().hasOnly(['uid', 'displayName', 'email', 'role', 'preferredLanguage', 'assignedArea', 'createdAt', 'updatedAt']) &&
+        isValidId(data.uid) &&
+        data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 120 &&
+        data.email is string && data.email.size() >= 3 && data.email.size() <= 160 &&
+        data.role in ['asha', 'supervisor'] &&
+        isValidLanguage(data.preferredLanguage) &&
+        data.assignedArea is string && data.assignedArea.size() <= 120 &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidPatient(data) {
+      return data.keys().hasAll([
+          'id', 'workerId', 'workerName', 'fullName', 'age', 'village',
+          'category', 'pregnancyStage', 'lastBpSystolic', 'lastBpDiastolic',
+          'lastVisitSummary', 'lastVisitDate', 'consentObtained', 'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'id', 'workerId', 'workerName', 'fullName', 'age', 'village',
+          'category', 'pregnancyStage', 'lastBpSystolic', 'lastBpDiastolic',
+          'lastVisitSummary', 'lastVisitDate', 'consentObtained', 'createdAt', 'updatedAt'
+        ]) &&
+        isValidId(data.id) &&
+        isValidId(data.workerId) &&
+        data.workerName is string && data.workerName.size() >= 1 && data.workerName.size() <= 120 &&
+        data.fullName is string && data.fullName.size() >= 1 && data.fullName.size() <= 120 &&
+        data.age is number && data.age >= 0 && data.age <= 120 &&
+        data.village is string && data.village.size() >= 1 && data.village.size() <= 120 &&
+        data.category in ['pregnant', 'postnatal', 'infant', 'general'] &&
+        data.pregnancyStage is string && data.pregnancyStage.size() <= 80 &&
+        data.lastBpSystolic is number && data.lastBpSystolic >= 0 && data.lastBpSystolic <= 300 &&
+        data.lastBpDiastolic is number && data.lastBpDiastolic >= 0 && data.lastBpDiastolic <= 200 &&
+        data.lastVisitSummary is string && data.lastVisitSummary.size() <= 500 &&
+        data.lastVisitDate is string && data.lastVisitDate.size() <= 40 &&
+        data.consentObtained is bool &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidVisit(data) {
+      return data.keys().hasAll([
+          'id', 'patientId', 'patientName', 'workerId', 'workerName', 'village',
+          'language', 'visitType', 'transcript', 'structuredSummary', 'pregnancyStage',
+          'bpSystolic', 'bpDiastolic', 'symptoms', 'medicines', 'followUpRequired',
+          'followUpDate', 'followUpReason', 'riskLevel', 'riskFlags', 'reviewStatus',
+          'reviewedBy', 'reviewNotes', 'consentConfirmed', 'workerConfirmed',
+          'capturedOffline', 'visitDate', 'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'id', 'patientId', 'patientName', 'workerId', 'workerName', 'village',
+          'language', 'visitType', 'transcript', 'structuredSummary', 'pregnancyStage',
+          'bpSystolic', 'bpDiastolic', 'symptoms', 'medicines', 'followUpRequired',
+          'followUpDate', 'followUpReason', 'riskLevel', 'riskFlags', 'reviewStatus',
+          'reviewedBy', 'reviewNotes', 'consentConfirmed', 'workerConfirmed',
+          'capturedOffline', 'visitDate', 'createdAt', 'updatedAt'
+        ]) &&
+        isValidId(data.id) &&
+        isValidId(data.patientId) &&
+        data.patientName is string && data.patientName.size() >= 1 && data.patientName.size() <= 120 &&
+        isValidId(data.workerId) &&
+        data.workerName is string && data.workerName.size() >= 1 && data.workerName.size() <= 120 &&
+        data.village is string && data.village.size() >= 1 && data.village.size() <= 120 &&
+        isValidLanguage(data.language) &&
+        data.visitType in ['ANC', 'PNC', 'Immunization', 'Newborn', 'General'] &&
+        data.transcript is string && data.transcript.size() >= 1 && data.transcript.size() <= 4000 &&
+        data.structuredSummary is string && data.structuredSummary.size() >= 1 && data.structuredSummary.size() <= 1000 &&
+        data.pregnancyStage is string && data.pregnancyStage.size() <= 80 &&
+        data.bpSystolic is number && data.bpSystolic >= 0 && data.bpSystolic <= 300 &&
+        data.bpDiastolic is number && data.bpDiastolic >= 0 && data.bpDiastolic <= 200 &&
+        isValidStringArray(data.symptoms, 15, 120) &&
+        isValidStringArray(data.medicines, 15, 120) &&
+        data.followUpRequired is bool &&
+        data.followUpDate is string && data.followUpDate.size() <= 40 &&
+        data.followUpReason is string && data.followUpReason.size() <= 300 &&
+        data.riskLevel in ['normal', 'attention', 'urgent'] &&
+        isValidStringArray(data.riskFlags, 10, 200) &&
+        data.reviewStatus in ['none', 'pending_review', 'reviewed', 'escalated'] &&
+        data.reviewedBy is string && data.reviewedBy.size() <= 120 &&
+        data.reviewNotes is string && data.reviewNotes.size() <= 500 &&
+        data.consentConfirmed is bool &&
+        data.workerConfirmed is bool &&
+        data.capturedOffline is bool &&
+        data.visitDate is string && data.visitDate.size() <= 40 &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidFollowUp(data) {
+      return data.keys().hasAll([
+          'id', 'patientId', 'patientName', 'visitId', 'workerId', 'village',
+          'reason', 'dueDate', 'priority', 'status', 'completedAt', 'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'id', 'patientId', 'patientName', 'visitId', 'workerId', 'village',
+          'reason', 'dueDate', 'priority', 'status', 'completedAt', 'createdAt', 'updatedAt'
+        ]) &&
+        isValidId(data.id) &&
+        isValidId(data.patientId) &&
+        data.patientName is string && data.patientName.size() >= 1 && data.patientName.size() <= 120 &&
+        isValidId(data.visitId) &&
+        isValidId(data.workerId) &&
+        data.village is string && data.village.size() >= 1 && data.village.size() <= 120 &&
+        data.reason is string && data.reason.size() >= 1 && data.reason.size() <= 300 &&
+        data.dueDate is string && data.dueDate.size() >= 8 && data.dueDate.size() <= 40 &&
+        data.priority in ['routine', 'priority', 'urgent'] &&
+        data.status in ['pending', 'completed', 'missed'] &&
+        data.completedAt is string && data.completedAt.size() <= 40 &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidAlertRule(data) {
+      return data.keys().hasAll([
+          'id', 'code', 'title', 'description', 'severity', 'enabled',
+          'bpSystolicThreshold', 'bpDiastolicThreshold', 'updatedBy', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'id', 'code', 'title', 'description', 'severity', 'enabled',
+          'bpSystolicThreshold', 'bpDiastolicThreshold', 'updatedBy', 'updatedAt'
+        ]) &&
+        isValidId(data.id) &&
+        data.code is string && data.code.size() >= 1 && data.code.size() <= 64 &&
+        data.title is string && data.title.size() >= 1 && data.title.size() <= 140 &&
+        data.description is string && data.description.size() >= 1 && data.description.size() <= 400 &&
+        data.severity in ['attention', 'urgent'] &&
+        data.enabled is bool &&
+        data.bpSystolicThreshold is number && data.bpSystolicThreshold >= 0 && data.bpSystolicThreshold <= 260 &&
+        data.bpDiastolicThreshold is number && data.bpDiastolicThreshold >= 0 && data.bpDiastolicThreshold <= 180 &&
+        data.updatedBy is string && data.updatedBy.size() <= 120 &&
+        data.updatedAt is timestamp;
+    }
+
+    // --- Collection Rules ---
+
+    // Connection check doc
+    match /test/connection {
+      allow get: if isSignedIn();
+    }
+
+    // Supervisor allowlist
+    match /admins/{uid} {
+      allow get: if isValidId(uid) && (isOwner(uid) || isBootstrappedAdmin());
+      allow list: if isBootstrappedAdmin();
+      allow create, update, delete: if isValidId(uid) && isBootstrappedAdmin();
+    }
+
+    // User profiles (PII isolated to owner or supervisor)
+    match /users/{userId} {
+      allow get: if isValidId(userId) && (isOwner(userId) || isSupervisor());
+      allow list: if isVerifiedEmail() && (isBootstrappedAdmin() || resource.data.uid == request.auth.uid);
+      allow create: if isVerifiedEmail() &&
+        isValidId(userId) &&
+        userId == request.auth.uid &&
+        isValidUser(incoming()) &&
+        incoming().uid == request.auth.uid &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time &&
+        (isBootstrappedAdmin() || incoming().role == 'asha');
+      allow update: if isVerifiedEmail() &&
+        isValidId(userId) &&
+        isValidUser(incoming()) &&
+        incoming().uid == existing().uid &&
+        incoming().email == existing().email &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        (
+          isBootstrappedAdmin() ||
+          (
+            isOwner(userId) &&
+            incoming().role == existing().role &&
+            incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'preferredLanguage', 'assignedArea', 'updatedAt'])
+          )
+        );
+      allow delete: if isValidId(userId) && isBootstrappedAdmin();
+    }
+
+    // Patients
+    match /patients/{patientId} {
+      allow get: if isValidId(patientId) && isVerifiedEmail() && (existing().workerId == request.auth.uid || isSupervisor());
+      allow list: if isVerifiedEmail() && (isBootstrappedAdmin() || resource.data.workerId == request.auth.uid);
+      allow create: if isVerifiedEmail() &&
+        isValidId(patientId) &&
+        isValidPatient(incoming()) &&
+        incoming().id == patientId &&
+        incoming().workerId == request.auth.uid &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time;
+      allow update: if isVerifiedEmail() &&
+        isValidId(patientId) &&
+        isValidPatient(incoming()) &&
+        incoming().id == existing().id &&
+        incoming().workerId == existing().workerId &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        (
+          isSupervisor() ||
+          (
+            existing().workerId == request.auth.uid &&
+            incoming().diff(existing()).affectedKeys().hasOnly([
+              'age', 'village', 'category', 'pregnancyStage',
+              'lastBpSystolic', 'lastBpDiastolic', 'lastVisitSummary',
+              'lastVisitDate', 'consentObtained', 'updatedAt'
+            ])
+          )
+        );
+      allow delete: if isValidId(patientId) && isBootstrappedAdmin();
+    }
+
+    // Visits (Requires explicit worker confirmation & patient consent on create; supervisor-only review updates)
+    match /visits/{visitId} {
+      allow get: if isValidId(visitId) && isVerifiedEmail() && (existing().workerId == request.auth.uid || isSupervisor());
+      allow list: if isVerifiedEmail() && (isBootstrappedAdmin() || resource.data.workerId == request.auth.uid);
+      allow create: if isVerifiedEmail() &&
+        isValidId(visitId) &&
+        isValidVisit(incoming()) &&
+        incoming().id == visitId &&
+        incoming().workerId == request.auth.uid &&
+        incoming().workerConfirmed == true &&
+        incoming().consentConfirmed == true &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time &&
+        exists(/databases/$(database)/documents/patients/$(incoming().patientId));
+      allow update: if isVerifiedEmail() &&
+        isValidId(visitId) &&
+        isValidVisit(incoming()) &&
+        incoming().id == existing().id &&
+        incoming().workerId == existing().workerId &&
+        incoming().patientId == existing().patientId &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        isSupervisor() &&
+        (existing().reviewStatus in ['none', 'pending_review'] || isBootstrappedAdmin()) &&
+        incoming().diff(existing()).affectedKeys().hasOnly(['reviewStatus', 'reviewedBy', 'reviewNotes', 'updatedAt']);
+      allow delete: if isValidId(visitId) && isBootstrappedAdmin();
+    }
+
+    // Follow-Ups
+    match /followups/{followUpId} {
+      allow get: if isValidId(followUpId) && isVerifiedEmail() && (existing().workerId == request.auth.uid || isSupervisor());
+      allow list: if isVerifiedEmail() && (isBootstrappedAdmin() || resource.data.workerId == request.auth.uid);
+      allow create: if isVerifiedEmail() &&
+        isValidId(followUpId) &&
+        isValidFollowUp(incoming()) &&
+        incoming().id == followUpId &&
+        incoming().workerId == request.auth.uid &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time &&
+        exists(/databases/$(database)/documents/patients/$(incoming().patientId));
+      allow update: if isVerifiedEmail() &&
+        isValidId(followUpId) &&
+        isValidFollowUp(incoming()) &&
+        incoming().id == existing().id &&
+        incoming().workerId == existing().workerId &&
+        incoming().patientId == existing().patientId &&
+        incoming().visitId == existing().visitId &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        (
+          isSupervisor() ||
+          (
+            existing().workerId == request.auth.uid &&
+            existing().status == 'pending' &&
+            incoming().status in ['completed', 'missed'] &&
+            incoming().diff(existing()).affectedKeys().hasOnly(['status', 'completedAt', 'updatedAt'])
+          )
+        );
+      allow delete: if isValidId(followUpId) && isBootstrappedAdmin();
+    }
+
+    // Configurable Clinical Alert Rules
+    match /alertRules/{ruleId} {
+      allow get: if isValidId(ruleId) && isVerifiedEmail();
+      allow list: if isVerifiedEmail() && resource.data.code is string;
+      allow create, update: if isValidId(ruleId) &&
+        isSupervisor() &&
+        isValidAlertRule(incoming()) &&
+        incoming().id == ruleId &&
+        incoming().updatedAt == request.time;
+      allow delete: if isValidId(ruleId) && isBootstrappedAdmin();
+    }
+  }
+}

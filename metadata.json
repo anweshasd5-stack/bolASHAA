@@ -1,0 +1,6 @@
+{
+  "name": "BolASHA",
+  "description": "Multilingual, voice-first AI field companion for India's ASHA community health workers with structured visit extraction, offline-first sync, and supervisor oversight.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
