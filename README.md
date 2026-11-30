@@ -34,7 +34,7 @@ Open **[http://localhost:8080](http://localhost:8080)** in **Google Chrome** or 
 | Resource | How to Access |
 | :--- | :--- |
 | **Local Docker App** | `http://localhost:8080` *(starts with `docker compose up --build`)* |
-| **Live HTTPS Demo** | [Open Live App](https://ais-pre-5d3ab7w7vgdqcpiqe6lsbh-765005639310.asia-southeast1.run.app) *(HTTPS enables Chrome/Edge microphone input)* |
+
 
 ---
 
